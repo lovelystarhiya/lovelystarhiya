@@ -8,4 +8,4 @@
 <br>
 <br>
 <br
-$\color{#eb9cb3}{\texttt{you were my new dream.}}$
+$\color{#EB9CB3}{\texttt{you were my new dream.}}$
